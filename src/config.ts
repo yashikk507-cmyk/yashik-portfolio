@@ -5,5 +5,5 @@ export const links = {
   email: 'Yashikk507@gmail.com',          // e.g. 'you@example.com'
   resume: '',         // put resume.pdf in /public, then set 'resume.pdf'
   plantRepo: '',
-  bharatChannel: '',
+  bharatChannel: 'https://www.youtube.com/@BHARAT-KATHA507',
 }
