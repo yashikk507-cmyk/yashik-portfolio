@@ -1,27 +1,51 @@
-# Yashik's portfolio
-React, Vite and TypeScript. Fully static, so there is no server to wake up.
+# Yashik Dhiman
 
-## Run locally (Node 20+)
-    npm install
-    npm run dev
-    npm run build && npm run preview
+Aspiring AI/ML and Data Science enthusiast interested in building practical applications with Python and modern web technologies.
 
-## Add your details
-Edit `src/config.ts`. For the resume, add `public/resume.pdf` and set `resume: 'resume.pdf'`.
+## About Me
 
-## Deploy to GitHub Pages
-1. Create an empty public repository named `yashik-portfolio`.
-2. In this folder:
+- Interested in Artificial Intelligence, Machine Learning, Data Science, and software development.
+- Building projects that solve practical problems.
+- Creating Hindi mythology and storytelling content for YouTube.
 
-       git init -b main
-       git add .
-       git commit -m "Portfolio"
-       git remote add origin https://github.com/yashikk507-cmyk/yashik-portfolio.git
-       git push -u origin main
+## Skills & Technologies
 
-3. In the repository: Settings, Pages, Source: **GitHub Actions**.
-4. Open the Actions tab; if the first run failed before step 3, re-run it.
+- Python
+- Streamlit
+- HTML
+- CSS
+- JavaScript
+- Git and GitHub
+- AI/ML and Data Science
 
-Site: https://yashikk507-cmyk.github.io/yashik-portfolio/
+## Projects
 
-If you rename the repository, change `base` in `vite.config.ts`.
+### Data Cleaner — DataPilot
+A web application for cleaning and preparing datasets.
+
+Live app: https://datacleaner-vkvsxf9hmc3kvfk7seuhjh.streamlit.app
+
+### AI Plant Disease Detection
+An AI-based plant disease detection project. The current model supports 12 plant types.
+
+### VoiceCraft AI
+**Status: In Development**
+
+A planned free, offline Hindi and English text-to-speech project. The voice engine is not built yet.
+
+## Content Creation
+
+### Bharat Katha
+A Hindi YouTube channel focused on Hindu mythology and animated storytelling.
+
+YouTube: https://www.youtube.com/@BHARAT-KATHA507
+
+## Experience
+
+- Internshala Student Partner
+
+## Connect
+
+- GitHub: https://github.com/yashikk507-cmyk
+- LinkedIn: https://www.linkedin.com/in/yashik-dhiman-a48519442/
+- Email: Yashikk507@gmail.com
