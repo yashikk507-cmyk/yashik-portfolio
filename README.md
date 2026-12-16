@@ -1,5 +1,7 @@
 # Yashik Dhiman
 
+[View My Portfolio](https://yashikk507-cmyk.github.io/yashik-portfolio/)
+
 Aspiring AI/ML and Data Science enthusiast interested in building practical applications with Python and modern web technologies.
 
 ## About Me
