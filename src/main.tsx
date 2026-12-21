@@ -93,7 +93,6 @@ function App() {
           <p>I’m an aspiring AI/ML engineer passionate about Python, data science and building practical technology that solves real-world problems.</p>
           <div className="row">
             <a className="btn solid" href="#projects"><ArrowDown />View My Projects</a>
-            <Btn href={resume} download icon={<Download />}>Download Resume</Btn>
             <Btn href={links.github} icon={<Github />}>GitHub</Btn>
             <Btn href={links.linkedin} icon={<Linkedin />}>LinkedIn</Btn>
           </div>
@@ -151,7 +150,6 @@ function App() {
             <Btn solid href={links.email && 'mailto:' + links.email} icon={<Mail />}>Email</Btn>
             <Btn href={links.github} icon={<Github />}>GitHub</Btn>
             <Btn href={links.linkedin} icon={<Linkedin />}>LinkedIn</Btn>
-            <Btn href={resume} download icon={<Download />}>Resume</Btn>
           </div></Reveal>
       </section>
       <footer>© {new Date().getFullYear()} Yashik</footer>
