@@ -56,7 +56,7 @@ const projects: Project[] = [
     text: 'Free, fully local Hindi and English text-to-speech with expressive emotion tags and voice cloning. Runs on CPU, no API key, no credits.',
     points: ['Emotion tags: grave, whispering, angry, excited and more', 'Voice cloning from a short clean reference', 'Long scripts split automatically with natural pauses', 'Gradio web UI plus terminal test script'],
     tech: ['Python', 'Chatterbox TTS', 'Gradio', 'Hindi', 'English'],
-    actions: [['GitHub', 'https://github.com/yashikk507-cmyk/VoiceCraft-AI']] },
+    actions: [['Live demo', 'https://huggingface.co/spaces/dhimann45/VoiceCraft-Ai'], ['GitHub', 'https://github.com/yashikk507-cmyk/VoiceCraft-AI']] },
   { name: 'Bharat Explains', tag: 'Creative content project', art: 'story', wide: true,
     text: 'Hindi animated storytelling around Hindu mythology: explainers and engaging short videos, created and planned.',
     tech: ['Storytelling', 'Animation', 'Short-form video'], actions: [['YouTube', links.bharatChannel]] },
