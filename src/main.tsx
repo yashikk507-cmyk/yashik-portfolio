@@ -70,7 +70,7 @@ const Art = ({ kind }: { kind: string }) => <div className={'art ' + kind} aria-
 </div>
 
 const skills: [string, string[]][] = [['Programming', ['Python']], ['AI and data', ['Artificial Intelligence', 'Machine Learning', 'Data Science', 'Data Analysis']], ['Development', ['Streamlit', 'GitHub', 'HTML', 'CSS', 'JavaScript']]]
-const journey = [['Foundations', 'Learning Python and working with data.'], ['Building', 'Making practical apps such as DataPilot with Streamlit.'], ['Applying AI', 'Using machine learning on problems like plant disease detection.'], ['Next', 'Developing VoiceCraft AI and growing as an AI/ML engineer.']]
+const journey = [['Foundations', 'Learning Python and working with data.'], ['Building', 'Making practical apps such as DataPilot with Streamlit.'], ['Applying AI', 'Using machine learning on problems like plant disease detection across 50 plants.'], ['Voice AI', 'Building VoiceCraft AI, a free local Hindi and English expressive text-to-speech tool.'], ['Internship', 'Hired as an AI/ML intern at InAmigos in December 2026.'], ['Next', 'Growing as an AI/ML engineer with real-world projects.']]
 
 function App() {
   const [loading, setLoading] = useState(true)
