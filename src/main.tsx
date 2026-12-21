@@ -135,7 +135,7 @@ function App() {
         <Reveal><h3>Experience and activities.</h3></Reveal>
         <ol className="line">
           <li><Reveal><h4>AI/ML Intern, InAmigos</h4><span className="tag">Internship</span><p>Hired as an AI/ML intern at InAmigos, working on machine learning and AI projects.</p></Reveal></li>
-          <li><Reveal><h4>Internshala Student Partner</h4><span className="tag">Offer accepted</span><p>A role focused on student engagement, outreach and promotional activities.</p></Reveal></li>
+          <li><Reveal><h4>Internshala Student Partner</h4><span className="tag">Completed, 20 December 2026</span><p>A role focused on student engagement, outreach and promotional activities. Completed on 20 December 2026.</p></Reveal></li>
           <li><Reveal><h4>Queens of Change, Data Science</h4><span className="tag">Interview process offered</span><p>Offered an interview process. This is not employment or a completed internship.</p></Reveal></li>
         </ol>
       </section>
