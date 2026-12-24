@@ -48,10 +48,10 @@ const projects: Project[] = [
     tech: ['Python', 'Streamlit'],
     actions: [['Live demo', 'https://datacleaner-vkvsxf9hmc3kvfk7seuhjh.streamlit.app'], ['GitHub', 'https://github.com/yashikk507-cmyk/DATA_Cleaner']] },
   { name: 'Plant Disease AI', tag: 'Machine learning project', art: 'leaf',
-    text: 'Upload a leaf photo and get the disease, confidence and treatment. Covers 50 distinct plants and 203 disease classes, trained on 53,000+ photos including real field photos.',
-    points: ['50 distinct plants, 203 classes', '85.8% validation accuracy, top-3 shown', 'Says unknown below 50% confidence instead of guessing', 'Grad-CAM heatmap shows where it looked', 'Works on laptop and phone'],
-    tech: ['Python', 'TensorFlow', 'MobileNetV2', 'FastAPI'],
-    actions: [['GitHub', 'https://github.com/yashikk507-cmyk/plant-disease-ai']] },
+    text: 'Upload a leaf photo and get the disease, confidence and treatment. Covers 63 distinct plants and 269 disease classes, trained on lab and real field photos, with medicine suggestions.',
+    points: ['63 distinct plants, 269 classes', '71.6% held-out field-photo accuracy, top-3 shown', 'Says unknown below 50% confidence instead of guessing', 'Grad-CAM heatmap shows where it looked', 'Works on laptop and phone'],
+    tech: ['Python', 'TensorFlow', 'EfficientNetV2B3', 'FastAPI'],
+    actions: [['GitHub', 'https://github.com/yashikk507-cmyk/Plant-disease-AI']] },
   { name: 'VoiceCraft AI', tag: 'Local AI voice tool', art: 'voice',
     text: 'Free, fully local Hindi and English text-to-speech with expressive emotion tags and voice cloning. Runs on CPU, no API key, no credits.',
     points: ['Emotion tags: grave, whispering, angry, excited and more', 'Voice cloning from a short clean reference', 'Long scripts split automatically with natural pauses', 'Gradio web UI plus terminal test script'],
@@ -70,7 +70,7 @@ const Art = ({ kind }: { kind: string }) => <div className={'art ' + kind} aria-
 </div>
 
 const skills: [string, string[]][] = [['Programming', ['Python']], ['AI and data', ['Artificial Intelligence', 'Machine Learning', 'Data Science', 'Data Analysis']], ['Development', ['Streamlit', 'GitHub', 'HTML', 'CSS', 'JavaScript']]]
-const journey = [['Foundations', 'Learning Python and working with data.'], ['Building', 'Making practical apps such as DataPilot with Streamlit.'], ['Applying AI', 'Using machine learning on problems like plant disease detection across 50 plants.'], ['Voice AI', 'Building VoiceCraft AI, a free local Hindi and English expressive text-to-speech tool.'], ['Internship', 'Hired as an AI/ML intern at InAmigos in December 2026.'], ['Next', 'Growing as an AI/ML engineer with real-world projects.']]
+const journey = [['Foundations', 'Learning Python and working with data.'], ['Building', 'Making practical apps such as DataPilot with Streamlit.'], ['Applying AI', 'Using machine learning on problems like plant disease detection across 63 plants.'], ['Voice AI', 'Building VoiceCraft AI, a free local Hindi and English expressive text-to-speech tool.'], ['Internship', 'Hired as an AI/ML intern at InAmigos in December 2026.'], ['Next', 'Growing as an AI/ML engineer with real-world projects.']]
 
 function App() {
   const [loading, setLoading] = useState(true)
